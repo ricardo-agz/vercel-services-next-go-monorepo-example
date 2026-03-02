@@ -60,4 +60,3 @@ Open `http://localhost:3000` and try:
 - `/api/hello` (Next.js API route)
 - `/svc/api/status` (Go route)
 - `/svc/api/items` (Go sample data)
-# vercel-services-next-go-monorepo-example
